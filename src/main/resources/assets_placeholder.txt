@@ -1,0 +1,1 @@
+Localization can be added in a later build. The initial toggle is G.

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "beardance",
+  "version": "${version}",
+  "name": "BearDance",
+  "description": "A client-only looping bear-inspired dance animation.",
+  "authors": ["PulseVisuals"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.pulse.beardance.BearDanceClient"]
+  },
+  "mixins": [
+    "beardance.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "=1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
